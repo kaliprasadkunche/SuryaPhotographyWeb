@@ -22,7 +22,7 @@ app.config['UPLOAD_FOLDER'] = str(UPLOAD_FOLDER)
 app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024  # 50MB max
 
 app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'super-secret-key')
-MONGODB_URI = os.environ.get('MONGODB_URI', 'mongodb+srv://kunchekalivaraprasad_db_user:Vc9QjnNSmmRvQGhV@cluster0.yhzusvl.mongodb.net/photography_portfolio?appName=Cluster0')
+MONGODB_URI = os.environ.get('MONGODB_URI', 'mongodb+srv://kunchekalivaraprasad_db_user:Vc9QjnNSmmRvQGhV@cluster0.yhzusvl.mongodb.net/photography_portfolio?retryWrites=true&w=majority&tlsAllowInvalidCertificates=true')
 
 # Cloudinary config
 cloudinary.config(
