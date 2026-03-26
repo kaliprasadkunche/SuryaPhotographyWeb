@@ -1,0 +1,8 @@
+Flask
+Flask-CORS
+pymongo
+cloudinary
+PyJWT
+bcrypt
+gunicorn
+python-dotenv
